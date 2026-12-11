@@ -1,23 +1,21 @@
 # Bài 1 · Sơ đồ stakeholder và chiến lược
 
-> Nộp 1 ảnh hoặc 1 trang. Cá nhân liệt kê ít nhất 6 stakeholder, sau đó nhóm thống nhất.
+> **Dự án:** Trợ lý AI đặt vé Zalo cho Nhà xe Đồng Hành (giai đoạn thử nghiệm Mức 0 → Mức 1; kết quả v2 đạt 20/24 ca = 83,3%, 0 lỗi nghiêm trọng).
 
 ## Ma trận ảnh hưởng – quan tâm
 
 | | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
-| **Ảnh hưởng cao** | Giữ hài lòng: [điền] | Quản lý chặt: [điền] |
-| **Ảnh hưởng thấp** | Theo dõi: [điền] | Thông tin đầy đủ: [điền] |
+| **Ảnh hưởng cao** | **Giữ hài lòng:**<br>• **Chủ Nhà xe / Giám đốc** *(Champion 1 · Ủng hộ)* — Được: giảm tải tổng đài, tăng tỷ lệ chốt vé / Mất: mất uy tín & tốn chi phí nếu AI báo sai.<br>• **Admin Zalo OA / Bên phần mềm vé đang dùng** *(Thận trọng 2)* — Được: tăng giá trị hệ thống bán vé / Mất: rủi ro lộ SĐT khách hoặc lỗi kết nối khi mở quyền Zalo OA. | **Quản lý chặt:**<br>• **Quản lý điều hành / Trưởng ca tổng đài** *(Champion 2 · Ủng hộ)* — Được: giảm thời gian xử lý ca (mục tiêu ≤ 3 phút/ca) / Mất: phải sắp xếp nhân viên duyệt nháp khi pilot.<br>• **Nhân viên trực tổng đài Zalo** *(Thận trọng 1)* — Được: bớt gõ tay 9 trường đặt vé / Mất: phải sửa nháp nhiều (> 25%) hoặc bị khách phàn nàn nếu gửi nhầm. |
+| **Ảnh hưởng thấp** | **Theo dõi:**<br>• **Tài xế / Phụ xe 4 tuyến** *(Trung lập)* — Được: thông tin khách đặt rõ ràng hơn / Mất: phải xử lý khách nhầm giờ/điểm đón ở bến nếu tổng đài chốt sai.<br>• **Các nhà xe khác trong nhóm thử (5–8 nhà xe)** *(Trung lập)* — Được: dùng thử công cụ 2,5 tr/tháng / Mất: phải thay đổi thói quen trực Zalo. | **Thông tin đầy đủ:**<br>• **Khách hàng đặt vé qua Zalo** *(Ủng hộ có điều kiện)* — Được: được trả lời nhanh trong 3 phút, đúng tuyến/giờ / Mất: khó chịu nếu AI hiểu sai ngày/giờ hoặc lộ SĐT.<br>• **Nhóm phát triển AI (Team Dai)** *(Ủng hộ)* — Được: chứng minh hiệu quả từ 83,3% lên ≥ 90% / Mất: áp lực mở rộng bộ đề 200 ca và trực sửa lỗi. |
 
 ## Đánh giá và chiến lược
 
-Ghi ít nhất 6 người; xác định Top 2 Champion và Top 2 người thận trọng hoặc Blocker khi có, và hành động cụ thể cho những người quan trọng. Ghi rõ nhãn Champion hoặc thận trọng / Blocker; người không nằm trong bảng có thể ghi ngắn thái độ và được/mất cạnh tên trong ma trận.
-
 | Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
+| **Chủ Nhà xe / Giám đốc** *(Champion 1)* | Giữ hài lòng · Ủng hộ | Giảm tải tổng đài, tăng doanh thu vé / Mất uy tín & tốn tiền nếu thử thất bại | Chi phí vượt mức (nguy > 2.500đ/ca) hoặc AI tự ý chốt vé sai lịch chạy | Gửi kết quả chạy thử ban đầu (đọc đúng phần lớn tin nhắn mẫu, chưa có ca báo sai giờ xe) kèm cam kết chi phí tối đa và điều kiện dừng để xin duyệt chạy thử 60 ngày | Trước khi bắt đầu tuần 1 của pilot |
+| **Quản lý điều hành / Trưởng ca tổng đài** *(Champion 2)* | Quản lý chặt · Ủng hộ | Kiểm soát KPI phản hồi ≤ 3 phút/ca / Tốn công bố trí người duyệt Mức 0–1 | Nhân viên vừa trực khách vừa chấm/sửa bản nháp AI bị quá tải giờ cao điểm | Thống nhất lịch phân ca duyệt nháp và theo dõi số tin nhắn nhân viên phải sửa lại hằng tuần | Trong tuần đầu khởi động pilot |
+| **Nhân viên trực tổng đài Zalo** *(Thận trọng 1)* | Quản lý chặt · Thận trọng | Bớt nhập tay thông tin đặt vé / Phải sửa bản nháp nếu máy đọc nhầm ý khách | Máy đọc nhầm giờ/tuyến (như "chủ nhật này", "10h đêm") làm mất công sửa hơn tự nhắn | Mời 2 nhân viên tổng đài dùng thử nút điền sẵn thông tin và gửi lại các tin nhắn khách hỏi khó để nhóm chỉnh cho sát thực tế | Hằng tuần từ tuần 1 đến ngày 60 |
+| **Admin Zalo OA / Bên phần mềm vé đang dùng** *(Thận trọng 2)* | Giữ hài lòng · Thận trọng | Mở rộng tính năng tự động trên Zalo / Chịu trách nhiệm nếu lộ SĐT khách hoặc lỗi OA | Mở quyền kết nối Zalo OA hoặc xuất lịch xe/bảng ghế làm lộ SĐT khách hàng | Làm việc trực tiếp với người giữ Zalo OA để giới hạn quyền đọc/trả lời nháp, che SĐT trong log và gắn nhãn AI | Trước ngày 30 (trước khi mở Mức 1) |
+| **Khách hàng đặt vé qua Zalo** | Thông tin đầy đủ · Ủng hộ có điều kiện | Đặt vé nhanh, không chờ lâu / Bực bội nếu nhận sai tuyến hoặc hiểu nhầm đã giữ chỗ | Nhầm tưởng tin nhắn AI trả lời là đã giữ chỗ thành công | Luôn hiển thị câu xác nhận chờ nhân viên chốt (không nói "đã đặt"); đo tỷ lệ khiếu nại (< 1%) | Liên tục trong suốt giai đoạn pilot |
+| **Tài xế / Phụ xe & Nhóm kỹ thuật AI (Team Dai)** | Theo dõi (Tài xế) · Thông tin đầy đủ (Team AI) | Hạn chế sai sót giờ đón khách; Team AI nâng độ chính xác thực tế | Tài xế lo khách ra nhầm giờ; Team AI thiếu ca thực tế để chỉnh sửa lỗi | Team AI nhận phản hồi ca sai từ tổng đài/tài xế để chỉnh lại cách đọc tin nhắn và chuẩn hóa lịch xe trước khi tính nối bảng ghế | Rà soát hằng tuần; quyết định nối bảng ghế ở ngày 90 |

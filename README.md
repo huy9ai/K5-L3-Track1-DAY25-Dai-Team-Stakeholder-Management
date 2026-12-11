@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | Dai |
+| Dự án và việc AI hỗ trợ | **Trợ lý AI đặt vé Zalo (Nhà xe Đồng Hành):** Đọc tin nhắn khách hàng qua Zalo, phân loại 4 ý định, trích xuất 9 trường đặt vé cho 4 tuyến cố định và soạn câu trả lời ngắn (≤ 2 câu) để nhân viên duyệt trước khi gửi. |
+| Người dùng trực tiếp và người có quyền quyết định | **Người dùng trực tiếp:** Nhân viên trực tổng đài nhà xe và khách hàng đặt vé qua Zalo. **Người quyết định:** Ban lãnh đạo / Chủ Nhà xe Đồng Hành. |
+| Giai đoạn hiện tại | Thử nghiệm (chuẩn bị pilot Mức 0 → Mức 1; bản v2 đạt 20/24 ca = 83,3%, 0 lỗi nghiêm trọng theo kết quả Lab 21). |
+| Vấn đề cần xử lý tiếp | Chốt phạm vi pilot 60 ngày, mở rộng bộ đề từ 24 lên 200 ca để vượt cổng ≥ 85%–90%, gắn nhãn AI bảo vệ dữ liệu SĐT khách và phân rõ trách nhiệm RACI khi có sự cố hoặc xin dùng chính thức. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.

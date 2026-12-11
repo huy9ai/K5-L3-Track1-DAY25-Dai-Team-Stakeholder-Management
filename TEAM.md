@@ -11,7 +11,7 @@
 | ---: | --- | --- | --- | --- |
 | 1 | Đinh Trần Nguyên | 2A202603517 | Trưởng nhóm / Owner Bài 1 | Chốt context dự án từ Lab 21–24, điền `README.md`, làm Bài 1 (`01-stakeholder.md`), tổng hợp `TEAM.md` & đẩy bài lên GitHub |
 | 2 | Bùi Gia Huy | 2A202603525 | Owner Bài 2 & Rà soát Rubric | Làm Bài 2 (`02-pitch-raci.md`), nháp cá nhân & rà soát `RUBRIC.md` |
-| 3 | Tuấn | [tự điền] | Owner Bài 3 & Bài 4 | Làm Bài 3 (`03-ai-team.md`) và Bài 4 (`04-team-health-growth.md`), nháp cá nhân |
+| 3 | Bùi Đức Tuấn | 2A202603902 | Owner Bài 3 & Bài 4 | Làm Bài 3 (`03-ai-team.md`) và Bài 4 (`04-team-health-growth.md`), nháp cá nhân |
 
 ## Sử dụng AI
 
@@ -19,6 +19,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
+| Claude Code (Claude) | Soạn nháp Bài 3 (kiến trúc, sơ đồ Mermaid, thứ tự 3 vị trí), Bài 4 (tính trung bình, khoảng thấp–cao từ phiếu điểm) và pitch cá nhân của Tuấn | Tuấn đối chiếu vai trò, người thận trọng và mốc ngày 30/60/90 với Bài 1 và README; tính lại trung bình bằng tay từ `04-diem-ca-nhan.md` |
 | Antigravity (Gemini) | Gợi ý cấu trúc phân công song song (`job.md`), tổng hợp số liệu từ Lab 21–24 và rà soát cấu trúc Bài 1 theo `RUBRIC.md` | Đối chiếu từng con số (83,3%, 20/24 ca, 0 lỗi nghiêm trọng, mốc 30/60/90 ngày, số liệu tài chính) với file kết quả thật từ Lab 21, 23, 24 và kiểm tra đủ tiêu chí `CP1.1`–`CP1.5`. |
 | Claude Code (Claude) | Soạn nháp Bài 2 (mối lo, pitch, phản biện, RACI), pitch cá nhân 3 câu của Huy và gợi ý ghi chú điểm Team Health | Huy chỉ cho dùng số liệu đã có trong repo (`README.md`, Bài 1); tự soát RACI theo 4 luật (đúng một A là người, ít nhất một R, R/A việc nội bộ thuộc team, C hỏi trước – I báo sau) và đối chiếu từng mục với `CP2.1`–`CP2.5`; tự chốt lại điểm Team Health của mình. |
 
@@ -38,8 +39,8 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/02-pitch-raci.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`; nhánh `huy/bai2-pitch-raci`.
 - Điều đã học hoặc cách áp dụng vào dự án: Phải tách người chuẩn bị hồ sơ (team là R) khỏi người có quyền duyệt (Chủ nhà xe là A ở quyết định dùng chính thức). Dòng tạm dừng hệ thống cần một A trong team được dừng ngay rồi báo sau (I), không phải chờ hỏi ý kiến (C), thì mới an toàn khi AI làm việc với khách thật.
 
-### Tuan-[MSSV]
+### BuiDucTuan-2A202603902
 
-- Công việc đã làm và phần bài phụ trách: [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [điền]
-- Điều đã học hoặc cách áp dụng vào dự án: [điền]
+- Công việc đã làm và phần bài phụ trách: Bài 3 (kiến trúc tập trung, team stream-aligned, sơ đồ vai trò, thứ tự bổ sung 3 vị trí), Bài 4 (tổng hợp điểm Team Health, kế hoạch 30 ngày), pitch 3 câu cho admin Zalo OA và phiếu điểm cá nhân.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/03-ai-team.md`, `report/team/04-team-health-growth.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`.
+- Điều đã học hoặc cách áp dụng vào dự án: Thứ tự bổ sung người đi theo trở ngại đang chặn pilot. Nhóm thiếu ca thật nên cần người gắn nhãn từ tổng đài trước, rồi mới đến bảo mật trước khi mở Mức 1, còn kỹ sư tích hợp chờ quyết định nối bảng ghế ở ngày 90.
